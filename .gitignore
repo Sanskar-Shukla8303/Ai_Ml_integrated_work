@@ -1,0 +1,17 @@
+# Compiled Java files
+*.class
+out/
+target/
+.idea/
+*.iml
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Ignore massive datasets (Optional: comment this out if your CSV is small enough to upload)
+# Dataset/*.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db
